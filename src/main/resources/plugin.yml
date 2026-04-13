@@ -1,0 +1,12 @@
+name: MenuBaneos
+version: '${version}'
+
+main: com.polemica.menuBaneos.MenuBaneos
+author: Dereek
+api-version: '1.21.4'
+load: POSTWORLD
+commands:
+  castigar:
+    description: Abre el menú interactivo para castigar a un jugador.
+    usage: /<command> <jugador>
+    permission: polemica.staff

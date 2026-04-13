@@ -1,0 +1,15 @@
+# Archivos de construcción (Junk)
+.gradle/
+build/
+bin/
+
+# Configuraciones de IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
